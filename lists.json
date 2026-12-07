@@ -1,0 +1,995 @@
+{
+ "parsed_file": "20261207T160650Z.json",
+ "parsed_at": "Mon Dec 7, 2026 9:06 AM MST",
+ "lists": [
+  {
+   "list": "reissue-preview",
+   "run_stamp": null,
+   "notice": "Hunt Codes Have Been Moved To The Leftover List. Please Check Back Next Week.",
+   "stamp_recorded": true,
+   "fetched_at": "Sun Dec 6, 2026 9:46 PM MST",
+   "source_file": "reissue-preview_20261207T044642Z_e28248ae244740f98fbb3a93579198e1574ae0a4d02f91cca8946f17850a3bc3.pdf",
+   "row_count": 0,
+   "rows": []
+  },
+  {
+   "list": "leftover",
+   "run_stamp": "Dec 06 2026 9:44:00 PM MST",
+   "notice": null,
+   "stamp_recorded": true,
+   "fetched_at": "Sun Dec 6, 2026 9:46 PM MST",
+   "source_file": "leftover_20261207T044642Z_a75318037f9a2b629ee0ce2e491b7debf5db0689e6b49cee1c88fe8a7d250247.pdf",
+   "row_count": 38,
+   "rows": [
+    {
+     "hunt_code": "AF112L1R",
+     "species": "pronghorn",
+     "units": [
+      "112",
+      "113",
+      "114",
+      "115"
+     ],
+     "list": "B",
+     "quantity": 63,
+     "seasons": [
+      {
+       "start": "12/05/2026",
+       "end": "12/13/2026"
+      }
+     ],
+     "description": "",
+     "decoded": {
+      "sex": "Female pronghorn",
+      "method": "Rifle",
+      "private_land": false,
+      "label": "Female pronghorn \u00b7 Rifle"
+     }
+    },
+    {
+     "hunt_code": "AF130P5R",
+     "species": "pronghorn",
+     "units": [
+      "130",
+      "146"
+     ],
+     "list": "B",
+     "quantity": 24,
+     "seasons": [
+      {
+       "start": "12/01/2026",
+       "end": "12/31/2026"
+      }
+     ],
+     "description": "PRIVATE LAND ONLY",
+     "decoded": {
+      "sex": "Female pronghorn",
+      "method": "Rifle",
+      "private_land": true,
+      "label": "Female pronghorn \u00b7 Rifle"
+     }
+    },
+    {
+     "hunt_code": "AF132P5R",
+     "species": "pronghorn",
+     "units": [
+      "132",
+      "139",
+      "145"
+     ],
+     "list": "B",
+     "quantity": 304,
+     "seasons": [
+      {
+       "start": "12/01/2026",
+       "end": "12/31/2026"
+      }
+     ],
+     "description": "PRIVATE LAND ONLY",
+     "decoded": {
+      "sex": "Female pronghorn",
+      "method": "Rifle",
+      "private_land": true,
+      "label": "Female pronghorn \u00b7 Rifle"
+     }
+    },
+    {
+     "hunt_code": "AF136P5R",
+     "species": "pronghorn",
+     "units": [
+      "136",
+      "143"
+     ],
+     "list": "B",
+     "quantity": 33,
+     "seasons": [
+      {
+       "start": "12/01/2026",
+       "end": "12/31/2026"
+      }
+     ],
+     "description": "PRIVATE LAND ONLY",
+     "decoded": {
+      "sex": "Female pronghorn",
+      "method": "Rifle",
+      "private_land": true,
+      "label": "Female pronghorn \u00b7 Rifle"
+     }
+    },
+    {
+     "hunt_code": "DE104O3A",
+     "species": "deer",
+     "units": [
+      "104",
+      "105",
+      "106"
+     ],
+     "list": "A",
+     "quantity": 22,
+     "seasons": [
+      {
+       "start": "10/01/2026",
+       "end": "10/23/2026"
+      },
+      {
+       "start": "11/04/2026",
+       "end": "11/30/2026"
+      },
+      {
+       "start": "12/15/2026",
+       "end": "12/31/2026"
+      }
+     ],
+     "description": "WHITETAIL ONLY",
+     "decoded": {
+      "sex": "Either-sex deer",
+      "method": "Archery",
+      "private_land": false,
+      "label": "Either-sex deer \u00b7 Archery"
+     }
+    },
+    {
+     "hunt_code": "DE107L2R",
+     "species": "deer",
+     "units": [
+      "107"
+     ],
+     "list": "A",
+     "quantity": 59,
+     "seasons": [
+      {
+       "start": "12/01/2026",
+       "end": "12/14/2026"
+      }
+     ],
+     "description": "WHITETAIL ONLY",
+     "decoded": {
+      "sex": "Either-sex deer",
+      "method": "Rifle",
+      "private_land": false,
+      "label": "Either-sex deer \u00b7 Rifle"
+     }
+    },
+    {
+     "hunt_code": "DE107O3A",
+     "species": "deer",
+     "units": [
+      "107"
+     ],
+     "list": "A",
+     "quantity": 28,
+     "seasons": [
+      {
+       "start": "10/01/2026",
+       "end": "10/23/2026"
+      },
+      {
+       "start": "11/04/2026",
+       "end": "11/30/2026"
+      },
+      {
+       "start": "12/15/2026",
+       "end": "12/31/2026"
+      }
+     ],
+     "description": "WHITETAIL ONLY",
+     "decoded": {
+      "sex": "Either-sex deer",
+      "method": "Archery",
+      "private_land": false,
+      "label": "Either-sex deer \u00b7 Archery"
+     }
+    },
+    {
+     "hunt_code": "DE109O3A",
+     "species": "deer",
+     "units": [
+      "109"
+     ],
+     "list": "A",
+     "quantity": 15,
+     "seasons": [
+      {
+       "start": "10/01/2026",
+       "end": "10/23/2026"
+      },
+      {
+       "start": "11/04/2026",
+       "end": "11/30/2026"
+      },
+      {
+       "start": "12/15/2026",
+       "end": "12/31/2026"
+      }
+     ],
+     "description": "WHITETAIL ONLY",
+     "decoded": {
+      "sex": "Either-sex deer",
+      "method": "Archery",
+      "private_land": false,
+      "label": "Either-sex deer \u00b7 Archery"
+     }
+    },
+    {
+     "hunt_code": "DE110O4A",
+     "species": "deer",
+     "units": [
+      "110",
+      "111",
+      "118",
+      "119",
+      "123",
+      "124"
+     ],
+     "list": "A",
+     "quantity": 26,
+     "seasons": [
+      {
+       "start": "10/01/2026",
+       "end": "10/23/2026"
+      },
+      {
+       "start": "11/04/2026",
+       "end": "12/31/2026"
+      }
+     ],
+     "description": "WHITETAIL ONLY",
+     "decoded": {
+      "sex": "Either-sex deer",
+      "method": "Archery",
+      "private_land": false,
+      "label": "Either-sex deer \u00b7 Archery"
+     }
+    },
+    {
+     "hunt_code": "DE112O4A",
+     "species": "deer",
+     "units": [
+      "112",
+      "113",
+      "114",
+      "115",
+      "120",
+      "121"
+     ],
+     "list": "A",
+     "quantity": 24,
+     "seasons": [
+      {
+       "start": "10/01/2026",
+       "end": "10/23/2026"
+      },
+      {
+       "start": "11/04/2026",
+       "end": "12/31/2026"
+      }
+     ],
+     "description": "WHITETAIL ONLY",
+     "decoded": {
+      "sex": "Either-sex deer",
+      "method": "Archery",
+      "private_land": false,
+      "label": "Either-sex deer \u00b7 Archery"
+     }
+    },
+    {
+     "hunt_code": "DE116L2R",
+     "species": "deer",
+     "units": [
+      "116",
+      "117"
+     ],
+     "list": "A",
+     "quantity": 2,
+     "seasons": [
+      {
+       "start": "12/01/2026",
+       "end": "12/14/2026"
+      }
+     ],
+     "description": "WHITETAIL ONLY",
+     "decoded": {
+      "sex": "Either-sex deer",
+      "method": "Rifle",
+      "private_land": false,
+      "label": "Either-sex deer \u00b7 Rifle"
+     }
+    },
+    {
+     "hunt_code": "DE116O1A",
+     "species": "deer",
+     "units": [
+      "116",
+      "117"
+     ],
+     "list": "A",
+     "quantity": 29,
+     "seasons": [
+      {
+       "start": "10/01/2026",
+       "end": "10/23/2026"
+      },
+      {
+       "start": "11/04/2026",
+       "end": "11/30/2026"
+      },
+      {
+       "start": "12/15/2026",
+       "end": "12/31/2026"
+      }
+     ],
+     "description": "",
+     "decoded": {
+      "sex": "Either-sex deer",
+      "method": "Archery",
+      "private_land": false,
+      "label": "Either-sex deer \u00b7 Archery"
+     }
+    },
+    {
+     "hunt_code": "DE116O3A",
+     "species": "deer",
+     "units": [
+      "116",
+      "117"
+     ],
+     "list": "A",
+     "quantity": 20,
+     "seasons": [
+      {
+       "start": "10/01/2026",
+       "end": "10/23/2026"
+      },
+      {
+       "start": "11/04/2026",
+       "end": "11/30/2026"
+      },
+      {
+       "start": "12/15/2026",
+       "end": "12/31/2026"
+      }
+     ],
+     "description": "WHITETAIL ONLY",
+     "decoded": {
+      "sex": "Either-sex deer",
+      "method": "Archery",
+      "private_land": false,
+      "label": "Either-sex deer \u00b7 Archery"
+     }
+    },
+    {
+     "hunt_code": "DE136O3A",
+     "species": "deer",
+     "units": [
+      "136",
+      "141",
+      "147"
+     ],
+     "list": "A",
+     "quantity": 14,
+     "seasons": [
+      {
+       "start": "10/01/2026",
+       "end": "10/23/2026"
+      },
+      {
+       "start": "11/04/2026",
+       "end": "11/30/2026"
+      },
+      {
+       "start": "12/15/2026",
+       "end": "12/31/2026"
+      }
+     ],
+     "description": "WHITETAIL ONLY",
+     "decoded": {
+      "sex": "Either-sex deer",
+      "method": "Archery",
+      "private_land": false,
+      "label": "Either-sex deer \u00b7 Archery"
+     }
+    },
+    {
+     "hunt_code": "DF091P5X",
+     "species": "deer",
+     "units": [
+      "091"
+     ],
+     "list": "C",
+     "quantity": 85,
+     "seasons": [
+      {
+       "start": "10/01/2026",
+       "end": "01/31/2027"
+      }
+     ],
+     "description": "SPECIAL RESTRICTIONS SEE BROCHURE, PRIVATE LAND ONLY",
+     "decoded": {
+      "sex": "Female deer",
+      "method": "Season choice",
+      "private_land": true,
+      "label": "Female deer \u00b7 Season choice"
+     }
+    },
+    {
+     "hunt_code": "DF092P5X",
+     "species": "deer",
+     "units": [
+      "092"
+     ],
+     "list": "C",
+     "quantity": 73,
+     "seasons": [
+      {
+       "start": "10/01/2026",
+       "end": "01/31/2027"
+      }
+     ],
+     "description": "SPECIAL RESTRICTIONS SEE BROCHURE, PRIVATE LAND ONLY",
+     "decoded": {
+      "sex": "Female deer",
+      "method": "Season choice",
+      "private_land": true,
+      "label": "Female deer \u00b7 Season choice"
+     }
+    },
+    {
+     "hunt_code": "DF096P6X",
+     "species": "deer",
+     "units": [
+      "096"
+     ],
+     "list": "C",
+     "quantity": 135,
+     "seasons": [
+      {
+       "start": "10/01/2026",
+       "end": "01/31/2027"
+      }
+     ],
+     "description": "SPECIAL RESTRICTIONS SEE BROCHURE, PRIVATE LAND ONLY EAST OF HWY 71",
+     "decoded": {
+      "sex": "Female deer",
+      "method": "Season choice",
+      "private_land": true,
+      "label": "Female deer \u00b7 Season choice"
+     }
+    },
+    {
+     "hunt_code": "DF103P5R",
+     "species": "deer",
+     "units": [
+      "103"
+     ],
+     "list": "B",
+     "quantity": 36,
+     "seasons": [
+      {
+       "start": "12/01/2026",
+       "end": "12/14/2026"
+      }
+     ],
+     "description": "PRIVATE LAND ONLY",
+     "decoded": {
+      "sex": "Female deer",
+      "method": "Rifle",
+      "private_land": true,
+      "label": "Female deer \u00b7 Rifle"
+     }
+    },
+    {
+     "hunt_code": "DF104L2R",
+     "species": "deer",
+     "units": [
+      "104"
+     ],
+     "list": "B",
+     "quantity": 38,
+     "seasons": [
+      {
+       "start": "12/01/2026",
+       "end": "12/14/2026"
+      }
+     ],
+     "description": "WHITETAIL ONLY",
+     "decoded": {
+      "sex": "Female deer",
+      "method": "Rifle",
+      "private_land": false,
+      "label": "Female deer \u00b7 Rifle"
+     }
+    },
+    {
+     "hunt_code": "DF104L3R",
+     "species": "deer",
+     "units": [
+      "104"
+     ],
+     "list": "C",
+     "quantity": 34,
+     "seasons": [
+      {
+       "start": "10/01/2026",
+       "end": "12/31/2026"
+      }
+     ],
+     "description": "SPECIAL RESTRICTIONS SEE BROCHURE",
+     "decoded": {
+      "sex": "Female deer",
+      "method": "Rifle",
+      "private_land": false,
+      "label": "Female deer \u00b7 Rifle"
+     }
+    },
+    {
+     "hunt_code": "DF105L2R",
+     "species": "deer",
+     "units": [
+      "105",
+      "106"
+     ],
+     "list": "B",
+     "quantity": 18,
+     "seasons": [
+      {
+       "start": "12/01/2026",
+       "end": "12/14/2026"
+      }
+     ],
+     "description": "WHITETAIL ONLY",
+     "decoded": {
+      "sex": "Female deer",
+      "method": "Rifle",
+      "private_land": false,
+      "label": "Female deer \u00b7 Rifle"
+     }
+    },
+    {
+     "hunt_code": "DF107L2R",
+     "species": "deer",
+     "units": [
+      "107"
+     ],
+     "list": "B",
+     "quantity": 57,
+     "seasons": [
+      {
+       "start": "12/01/2026",
+       "end": "12/14/2026"
+      }
+     ],
+     "description": "WHITETAIL ONLY",
+     "decoded": {
+      "sex": "Female deer",
+      "method": "Rifle",
+      "private_land": false,
+      "label": "Female deer \u00b7 Rifle"
+     }
+    },
+    {
+     "hunt_code": "DF107O3A",
+     "species": "deer",
+     "units": [
+      "107"
+     ],
+     "list": "B",
+     "quantity": 12,
+     "seasons": [
+      {
+       "start": "10/01/2026",
+       "end": "10/23/2026"
+      },
+      {
+       "start": "11/04/2026",
+       "end": "11/30/2026"
+      },
+      {
+       "start": "12/15/2026",
+       "end": "12/31/2026"
+      }
+     ],
+     "description": "WHITETAIL ONLY",
+     "decoded": {
+      "sex": "Female deer",
+      "method": "Archery",
+      "private_land": false,
+      "label": "Female deer \u00b7 Archery"
+     }
+    },
+    {
+     "hunt_code": "DF109O3A",
+     "species": "deer",
+     "units": [
+      "109"
+     ],
+     "list": "B",
+     "quantity": 10,
+     "seasons": [
+      {
+       "start": "10/01/2026",
+       "end": "10/23/2026"
+      },
+      {
+       "start": "11/04/2026",
+       "end": "11/30/2026"
+      },
+      {
+       "start": "12/15/2026",
+       "end": "12/31/2026"
+      }
+     ],
+     "description": "WHITETAIL ONLY",
+     "decoded": {
+      "sex": "Female deer",
+      "method": "Archery",
+      "private_land": false,
+      "label": "Female deer \u00b7 Archery"
+     }
+    },
+    {
+     "hunt_code": "DF110O4A",
+     "species": "deer",
+     "units": [
+      "110",
+      "111",
+      "118",
+      "119",
+      "123",
+      "124"
+     ],
+     "list": "B",
+     "quantity": 6,
+     "seasons": [
+      {
+       "start": "10/01/2026",
+       "end": "10/23/2026"
+      },
+      {
+       "start": "11/04/2026",
+       "end": "12/31/2026"
+      }
+     ],
+     "description": "WHITETAIL ONLY",
+     "decoded": {
+      "sex": "Female deer",
+      "method": "Archery",
+      "private_land": false,
+      "label": "Female deer \u00b7 Archery"
+     }
+    },
+    {
+     "hunt_code": "DF112O4A",
+     "species": "deer",
+     "units": [
+      "112",
+      "113",
+      "114",
+      "115",
+      "120",
+      "121"
+     ],
+     "list": "B",
+     "quantity": 11,
+     "seasons": [
+      {
+       "start": "10/01/2026",
+       "end": "10/23/2026"
+      },
+      {
+       "start": "11/04/2026",
+       "end": "12/31/2026"
+      }
+     ],
+     "description": "WHITETAIL ONLY",
+     "decoded": {
+      "sex": "Female deer",
+      "method": "Archery",
+      "private_land": false,
+      "label": "Female deer \u00b7 Archery"
+     }
+    },
+    {
+     "hunt_code": "DF116O3A",
+     "species": "deer",
+     "units": [
+      "116",
+      "117"
+     ],
+     "list": "B",
+     "quantity": 3,
+     "seasons": [
+      {
+       "start": "10/01/2026",
+       "end": "10/23/2026"
+      },
+      {
+       "start": "11/04/2026",
+       "end": "11/30/2026"
+      },
+      {
+       "start": "12/15/2026",
+       "end": "12/31/2026"
+      }
+     ],
+     "description": "WHITETAIL ONLY",
+     "decoded": {
+      "sex": "Female deer",
+      "method": "Archery",
+      "private_land": false,
+      "label": "Female deer \u00b7 Archery"
+     }
+    },
+    {
+     "hunt_code": "DF117L1R",
+     "species": "deer",
+     "units": [
+      "117"
+     ],
+     "list": "A",
+     "quantity": 1,
+     "seasons": [
+      {
+       "start": "12/01/2026",
+       "end": "12/14/2026"
+      }
+     ],
+     "description": "",
+     "decoded": {
+      "sex": "Female deer",
+      "method": "Rifle",
+      "private_land": false,
+      "label": "Female deer \u00b7 Rifle"
+     }
+    },
+    {
+     "hunt_code": "DF141L1R",
+     "species": "deer",
+     "units": [
+      "141"
+     ],
+     "list": "A",
+     "quantity": 4,
+     "seasons": [
+      {
+       "start": "12/01/2026",
+       "end": "12/14/2026"
+      }
+     ],
+     "description": "",
+     "decoded": {
+      "sex": "Female deer",
+      "method": "Rifle",
+      "private_land": false,
+      "label": "Female deer \u00b7 Rifle"
+     }
+    },
+    {
+     "hunt_code": "DM091P5R",
+     "species": "deer",
+     "units": [
+      "091"
+     ],
+     "list": "A",
+     "quantity": 1,
+     "seasons": [
+      {
+       "start": "12/01/2026",
+       "end": "12/14/2026"
+      }
+     ],
+     "description": "PRIVATE LAND ONLY",
+     "decoded": {
+      "sex": "Male deer",
+      "method": "Rifle",
+      "private_land": true,
+      "label": "Male deer \u00b7 Rifle"
+     }
+    },
+    {
+     "hunt_code": "DM103P5R",
+     "species": "deer",
+     "units": [
+      "103"
+     ],
+     "list": "A",
+     "quantity": 15,
+     "seasons": [
+      {
+       "start": "12/01/2026",
+       "end": "12/14/2026"
+      }
+     ],
+     "description": "PRIVATE LAND ONLY",
+     "decoded": {
+      "sex": "Male deer",
+      "method": "Rifle",
+      "private_land": true,
+      "label": "Male deer \u00b7 Rifle"
+     }
+    },
+    {
+     "hunt_code": "EF006P5R",
+     "species": "elk",
+     "units": [
+      "006",
+      "016",
+      "017",
+      "161",
+      "171"
+     ],
+     "list": "B",
+     "quantity": 33,
+     "seasons": [
+      {
+       "start": "08/15/2026",
+       "end": "01/31/2027"
+      }
+     ],
+     "description": "PRIVATE LAND ONLY",
+     "decoded": {
+      "sex": "Female elk",
+      "method": "Rifle",
+      "private_land": true,
+      "label": "Female elk \u00b7 Rifle"
+     }
+    },
+    {
+     "hunt_code": "EF009P5R",
+     "species": "elk",
+     "units": [
+      "009"
+     ],
+     "list": "B",
+     "quantity": 19,
+     "seasons": [
+      {
+       "start": "09/01/2026",
+       "end": "01/31/2027"
+      }
+     ],
+     "description": "PRIVATE LAND ONLY",
+     "decoded": {
+      "sex": "Female elk",
+      "method": "Rifle",
+      "private_land": true,
+      "label": "Female elk \u00b7 Rifle"
+     }
+    },
+    {
+     "hunt_code": "EF019P5R",
+     "species": "elk",
+     "units": [
+      "019"
+     ],
+     "list": "B",
+     "quantity": 6,
+     "seasons": [
+      {
+       "start": "09/01/2026",
+       "end": "01/31/2027"
+      }
+     ],
+     "description": "PRIVATE LAND ONLY",
+     "decoded": {
+      "sex": "Female elk",
+      "method": "Rifle",
+      "private_land": true,
+      "label": "Female elk \u00b7 Rifle"
+     }
+    },
+    {
+     "hunt_code": "EF023P5R",
+     "species": "elk",
+     "units": [
+      "023",
+      "024"
+     ],
+     "list": "B",
+     "quantity": 14,
+     "seasons": [
+      {
+       "start": "12/01/2026",
+       "end": "12/31/2026"
+      }
+     ],
+     "description": "PRIVATE LAND ONLY",
+     "decoded": {
+      "sex": "Female elk",
+      "method": "Rifle",
+      "private_land": true,
+      "label": "Female elk \u00b7 Rifle"
+     }
+    },
+    {
+     "hunt_code": "EF035P5R",
+     "species": "elk",
+     "units": [
+      "035"
+     ],
+     "list": "B",
+     "quantity": 13,
+     "seasons": [
+      {
+       "start": "08/15/2026",
+       "end": "01/15/2027"
+      }
+     ],
+     "description": "PRIVATE LAND ONLY",
+     "decoded": {
+      "sex": "Female elk",
+      "method": "Rifle",
+      "private_land": true,
+      "label": "Female elk \u00b7 Rifle"
+     }
+    },
+    {
+     "hunt_code": "EF036P5R",
+     "species": "elk",
+     "units": [
+      "036",
+      "361"
+     ],
+     "list": "B",
+     "quantity": 35,
+     "seasons": [
+      {
+       "start": "08/15/2026",
+       "end": "01/15/2027"
+      }
+     ],
+     "description": "PRIVATE LAND ONLY",
+     "decoded": {
+      "sex": "Female elk",
+      "method": "Rifle",
+      "private_land": true,
+      "label": "Female elk \u00b7 Rifle"
+     }
+    },
+    {
+     "hunt_code": "EF086P5R",
+     "species": "elk",
+     "units": [
+      "086",
+      "691",
+      "861"
+     ],
+     "list": "B",
+     "quantity": 367,
+     "seasons": [
+      {
+       "start": "09/01/2026",
+       "end": "01/31/2027"
+      }
+     ],
+     "description": "PRIVATE LAND ONLY",
+     "decoded": {
+      "sex": "Female elk",
+      "method": "Rifle",
+      "private_land": true,
+      "label": "Female elk \u00b7 Rifle"
+     }
+    }
+   ]
+  }
+ ]
+}
