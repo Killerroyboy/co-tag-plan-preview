@@ -387,3 +387,12 @@ a.tag:hover { text-decoration: underline; }
 .snap p + p { padding-top: 0; }
 .snap a { color: inherit; font-weight: 600; }
 .snap-warn { font-weight: 600; }
+
+/* how returned tags work */
+.how { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 14px 18px; }
+.how > summary { cursor: pointer; font-weight: 600; }
+.how[open] > summary { margin-bottom: 10px; }
+.how-list { margin: 10px 0; padding-left: 22px; display: grid; gap: 12px; }
+.how-list blockquote { margin: 0; padding-left: 12px; border-left: 3px solid var(--forest-2); }
+.how-list blockquote + blockquote { margin-top: 6px; }
+.how-own { margin: 0; font-weight: 600; }
